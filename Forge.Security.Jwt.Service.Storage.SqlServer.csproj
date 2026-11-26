@@ -23,7 +23,7 @@
 		<Copyright>Copyright © Zoltan Juhasz, 2022-2026</Copyright>
 		<PackageId>Forge.Security.Jwt.Service.Storage.SqlServer</PackageId>
 		<Title>Forge Security Jwt Service Storage SqlServer</Title>
-		<Description>Forge Security Jwt Service Storage SqlServer</Description>
+		<Description>SQL Server-backed JWT refresh token storage provider for .NET and ASP.NET Core. Provides persistent token storage using Entity Framework Core and integrates seamlessly with Forge.Security.Jwt.Service. Targets .NET 8, 9, 10 and 11.</Description>
 		<PackageProjectUrl>https://github.com/JZO001/Forge.Security.Jwt.Service.Storage.SqlServer</PackageProjectUrl>
 		<RepositoryUrl>https://github.com/JZO001/Forge.Security.Jwt.Service.Storage.SqlServer</RepositoryUrl>
 		<Authors>Zoltan Juhasz</Authors>
@@ -34,7 +34,7 @@
 		<Version>$(AssemblyVersion)</Version>
 		<FileVersion>$(AssemblyVersion)</FileVersion>
 		<PackageLicenseExpression>MIT</PackageLicenseExpression>
-		<PackageTags>jwt, security, sql, storage, provider, mssql</PackageTags>
+		<PackageTags>jwt;jwt-authentication;authentication;authorization;security;refresh-token;refresh-tokens;token-storage;token-persistence;sql-server;sqlserver;mssql;entity-framework-core;ef-core;aspnetcore;dotnet;csharp;storage-provider;dependency-injection;database;forge</PackageTags>		
 		<PackageOutputPath>../.Documents/</PackageOutputPath>
 	</PropertyGroup>
 
